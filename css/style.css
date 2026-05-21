@@ -1,0 +1,127 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    background-color: #f4f4f4;
+    color: #222;
+}
+
+header{
+    background-color: #111;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+nav{
+    margin-top: 10px;
+}
+
+nav a{
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}
+
+nav a:hover{
+    color: red;
+}
+
+.banner{
+    background: linear-gradient(to right, #000000, #444444);
+    color: white;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.banner h2{
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.conteudo{
+    width: 80%;
+    margin: 40px auto;
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+}
+
+.conteudo img{
+    width: 100%;
+    margin: 20px 0;
+    border-radius: 10px;
+}
+
+.conteudo ul{
+    margin-top: 15px;
+    margin-left: 20px;
+}
+
+.formulario{
+    width: 80%;
+    margin: 40px auto;
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+}
+
+form input,
+form textarea{
+    margin-bottom: 15px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+button{
+    background-color: red;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover{
+    background-color: darkred;
+}
+
+footer{
+    background-color: #111;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+}
+
+.card img{
+    height: 250px;
+    object-fit: cover;
+}
+
+@media(max-width: 768px){
+    .conteudo,
+    .formulario{
+        width: 95%;
+    }
+
+    .banner h2{
+        font-size: 28px;
+    }
+
+    nav a{
+        display: block;
+        margin: 10px 0;
+    }
+}
